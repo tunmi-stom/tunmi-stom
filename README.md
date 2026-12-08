@@ -1,3 +1,4 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=tunmi-stom&theme=0)](https://git-wrapped.com/profiles/tunmi-stom)
 ## Hi👋, I'm Tunmise — currently building in Abuja, Nigeria,
 I build reliable backend systems that are secure, scalable, and built to last. Backend developer specializing in Python, FastAPI, databases, and API development. I spend my days designing architectures, optimizing performance, and turning complex business requirements into dependable software.
 # TECH STACK
