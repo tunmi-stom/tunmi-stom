@@ -1,4 +1,3 @@
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=tunmi-stom&theme=0)](https://git-wrapped.com/profiles/tunmi-stom)
 ## Hi👋, I'm Tunmise — currently building in Abuja, Nigeria,
 I build reliable backend systems that are secure, scalable, and built to last. Backend developer specializing in Python, FastAPI, databases, and API development. I spend my days designing architectures, optimizing performance, and turning complex business requirements into dependable software.
 # TECH STACK
@@ -51,5 +50,7 @@ wallet ownership through signed nonces and issues JWTs.
 ![Top Languages](https://github-readme-stats-xi-drab-g5j6ft6dfg.vercel.app/api/top-langs/?username=tunmi-stom&layout=compact&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=tunmi-stom&theme=tokyonight)
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=tunmi-stom&theme=0)](https://git-wrapped.com/profiles/tunmi-stom)
 
 Profile Views: ![Profile Views](https://komarev.com/ghpvc/?username=tunmi-stom&color=brightgreen)
