@@ -52,5 +52,3 @@ wallet ownership through signed nonces and issues JWTs.
 ![GitHub Streak](https://streak-stats.demolab.com?user=tunmi-stom&theme=tokyonight)
 
 [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=tunmi-stom&theme=0)](https://git-wrapped.com/profiles/tunmi-stom)
-
-Profile Views: ![Profile Views](https://komarev.com/ghpvc/?username=tunmi-stom&color=brightgreen)
